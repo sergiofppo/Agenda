@@ -1,5 +1,3 @@
-Perfeito! Aqui está o README atualizado destacando o estudo de **Exceptions**:
-
 ---
 
 # 📒 Agenda
