@@ -10,9 +10,8 @@ O código utiliza **exceções personalizadas** para lidar com situações como 
 ## 🚀 Funcionalidades
 
 * ➕ **Adicionar contato** com nome, telefone e e-mail
-* 🔍 **Pesquisar contato** pelo nome
+* 🔍 **Consultar contato** pelo nome
 * 📋 **Listar todos os contatos cadastrados**
-* ❌ **Remover contato**
 * ⚠️ **Lançamento e tratamento de Exceptions personalizadas**
 
 ---
